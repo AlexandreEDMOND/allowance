@@ -1,0 +1,67 @@
+/* SPDX-License-Identifier: MIT */
+
+.allowance-panel-box {
+  spacing: 10px;
+}
+
+.allowance-chip {
+  spacing: 5px;
+}
+
+.allowance-panel-meter {
+  width: 16px;
+  height: 11px;
+}
+
+.allowance-panel-label {
+  font-feature-settings: "tnum";
+}
+
+.allowance-menu {
+  min-width: 300px;
+}
+
+.allowance-header {
+  spacing: 8px;
+}
+
+.allowance-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+}
+
+.allowance-provider-name {
+  font-weight: bold;
+}
+
+.allowance-plan {
+  font-size: 0.85em;
+  padding: 1px 8px;
+  border-radius: 99px;
+  background-color: rgba(128, 128, 128, 0.25);
+}
+
+.allowance-row {
+  spacing: 4px;
+}
+
+.allowance-row-value {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.allowance-bar {
+  height: 7px;
+}
+
+.allowance-row-sub,
+.allowance-note {
+  font-size: 0.85em;
+  color: rgba(128, 128, 128, 1);
+}
+
+.allowance-error {
+  font-size: 0.9em;
+  color: #e5a50a;
+}

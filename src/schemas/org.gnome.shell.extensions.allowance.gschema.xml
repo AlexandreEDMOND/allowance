@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.allowance" path="/org/gnome/shell/extensions/allowance/">
+    <key name="enable-claude" type="b">
+      <default>true</default>
+      <summary>Show Claude usage</summary>
+    </key>
+    <key name="enable-codex" type="b">
+      <default>true</default>
+      <summary>Show Codex (ChatGPT) usage</summary>
+    </key>
+    <key name="panel-metric" type="s">
+      <choices>
+        <choice value="session"/>
+        <choice value="weekly"/>
+        <choice value="highest"/>
+      </choices>
+      <default>"session"</default>
+      <summary>Which window the top bar percentage shows</summary>
+    </key>
+    <key name="show-percent" type="b">
+      <default>true</default>
+      <summary>Show the percentage next to the meter</summary>
+    </key>
+    <key name="show-names" type="b">
+      <default>false</default>
+      <summary>Show provider names in the top bar</summary>
+    </key>
+    <key name="refresh-minutes" type="u">
+      <range min="1" max="60"/>
+      <default>5</default>
+      <summary>Minutes between refreshes</summary>
+    </key>
+    <key name="warning-threshold" type="u">
+      <range min="1" max="100"/>
+      <default>75</default>
+      <summary>Percentage at which meters turn amber</summary>
+    </key>
+    <key name="critical-threshold" type="u">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Percentage at which meters turn red</summary>
+    </key>
+  </schema>
+</schemalist>

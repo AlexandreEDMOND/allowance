@@ -1,0 +1,4 @@
+build/
+*.zip
+*.mo
+schemas/gschemas.compiled

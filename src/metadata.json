@@ -1,0 +1,10 @@
+{
+  "uuid": "allowance@alexandreedmond.github.io",
+  "name": "Allowance",
+  "description": "Shows how much of your Claude and ChatGPT Codex plan limits you have used, right in the top bar: 5-hour session, weekly window, reset times and pace.\n\nReads the login that Claude Code (~/.claude/.credentials.json) and the Codex CLI (~/.codex/auth.json) already store on your computer. Tokens are only sent to api.anthropic.com and chatgpt.com. Not affiliated with Anthropic or OpenAI.",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "url": "https://github.com/AlexandreEDMOND/allowance",
+  "settings-schema": "org.gnome.shell.extensions.allowance",
+  "gettext-domain": "allowance@alexandreedmond.github.io",
+  "version-name": "0.1.0"
+}

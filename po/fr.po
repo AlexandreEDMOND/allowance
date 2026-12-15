@@ -1,0 +1,160 @@
+# French translation for Allowance.
+# SPDX-License-Identifier: MIT
+msgid ""
+msgstr ""
+"Project-Id-Version: allowance\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "5-hour session"
+msgstr "Session de 5 h"
+
+msgid "About"
+msgstr "À propos"
+
+msgid "Allowance"
+msgstr "Allowance"
+
+msgid "Amber from (%)"
+msgstr "Orange à partir de (%)"
+
+msgid "Behavior"
+msgstr "Comportement"
+
+msgid "Claude"
+msgstr "Claude"
+
+msgid "Codex (ChatGPT)"
+msgstr "Codex (ChatGPT)"
+
+msgid "Could not read usage data."
+msgstr "Impossible de lire les données d’usage."
+
+msgid "Credits: %s"
+msgstr "Crédits : %s"
+
+msgid "Credits: unlimited"
+msgstr "Crédits : illimités"
+
+msgid "%d d %d h"
+msgstr "%d j %d h"
+
+msgid "%d h %d min"
+msgstr "%d h %d min"
+
+msgid "%d min"
+msgstr "%d min"
+
+msgid "Extra usage: %s"
+msgstr "Usage supplémentaire : %s"
+
+msgid "Extra usage: %s / %s"
+msgstr "Usage supplémentaire : %s / %s"
+
+msgid "General"
+msgstr "Général"
+
+msgid "Limit reached."
+msgstr "Limite atteinte."
+
+msgid "Loading…"
+msgstr "Chargement…"
+
+msgid "Login expired. Open Claude Code once to refresh it."
+msgstr "Connexion expirée. Ouvre Claude Code une fois pour la rafraîchir."
+
+msgid "Login expired. Run “codex login” again."
+msgstr "Connexion expirée. Relance « codex login »."
+
+msgid "Network error. Will retry."
+msgstr "Erreur réseau. Nouvel essai bientôt."
+
+msgid "No provider enabled. Turn one on in the settings."
+msgstr "Aucun service activé. Active-en un dans les réglages."
+
+msgid "Not signed in. Run “%s” in a terminal."
+msgstr "Non connecté. Lance « %s » dans un terminal."
+
+msgid "Percentage shown"
+msgstr "Pourcentage affiché"
+
+msgid "Providers"
+msgstr "Services"
+
+msgid "Reads ~/.claude/.credentials.json"
+msgstr "Lit ~/.claude/.credentials.json"
+
+msgid "Reads ~/.codex/auth.json"
+msgstr "Lit ~/.codex/auth.json"
+
+msgid "Red from (%)"
+msgstr "Rouge à partir de (%)"
+
+msgid "Refresh every (minutes)"
+msgstr "Actualiser toutes les (minutes)"
+
+msgid "Refreshing…"
+msgstr "Actualisation…"
+
+msgid "Refresh now"
+msgstr "Actualiser maintenant"
+
+msgid "Resets in %s · %s"
+msgstr "Réinitialisation dans %s · %s"
+
+msgid "Resetting now"
+msgstr "Réinitialisation en cours"
+
+msgid "Session (5 h)"
+msgstr "Session (5 h)"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Showing data from %s."
+msgstr "Données de %s affichées."
+
+msgid "Show percentage"
+msgstr "Afficher le pourcentage"
+
+msgid "Show provider names"
+msgstr "Afficher le nom des services"
+
+msgid "Source code and issues"
+msgstr "Code source et signalements"
+
+msgid "The service answered %s."
+msgstr "Le service a répondu %s."
+
+msgid "Top bar"
+msgstr "Barre du haut"
+
+msgid "Updated at %s"
+msgstr "Mis à jour à %s"
+
+msgid "Usage comes from the same undocumented endpoints the official CLIs use, so it may stop working if they change. Tokens are only sent to api.anthropic.com and chatgpt.com. Not affiliated with Anthropic or OpenAI."
+msgstr "Les données viennent des mêmes points d’accès non documentés que les CLI officielles : l’extension peut cesser de fonctionner s’ils changent. Les jetons ne sont envoyés qu’à api.anthropic.com et chatgpt.com. Projet non affilié à Anthropic ni à OpenAI."
+
+msgid "Usage window"
+msgstr "Fenêtre d’usage"
+
+msgid "Uses the login of Claude Code and of the Codex CLI already on this computer."
+msgstr "Utilise la connexion de Claude Code et de la CLI Codex déjà présente sur cet ordinateur."
+
+msgid "Weekly"
+msgstr "Hebdomadaire"
+
+msgid "Weekly · Opus"
+msgstr "Hebdomadaire · Opus"
+
+msgid "Weekly · Sonnet"
+msgstr "Hebdomadaire · Sonnet"
+
+msgid "Whichever is higher"
+msgstr "Le plus élevé des deux"
+
+msgid "Window (%s)"
+msgstr "Fenêtre (%s)"
